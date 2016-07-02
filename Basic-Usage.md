@@ -8,8 +8,8 @@ You can choose to run `smake` without any `target` parameters, if you want to ex
 
 Example:
 ```
-smake
-smake clean
+smake # Runs the default target
+smake clean # Runs the target 'clean'
 ```
 
 ----
@@ -19,17 +19,17 @@ Basic Parameters
 If you have multiple Makefiles in one root directory the `--makefile (file)` flag allows you to select the Makefile you want to execute.<br>
 Example:
 ```
-smake --makefile foo
-smake --makefile bar
+smake --makefile foo           # loads the makefile 'foo'
+smake --makefile bar           # loads the makefile 'bar'
 # You can combine parameters!
-smake clean --makefile foo
-smake clean --makefile bar
+smake clean --makefile foo     # loads the makefile 'foo' and executes target 'clean'
+smake clean --makefile bar     # loads the makefile 'bar' and executes target 'clean'
 ```
 ----
 
 If you want to specify a non-default executable name, the `--out` flag allows you to specify the output file.<br>
 Example:
 ```
-smake --out foo
-smake --out bar
+smake --out foo               # sets output file to be 'foo'
+smake --out bar               # sets output file to be 'bar'
 ```
