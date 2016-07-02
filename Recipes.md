@@ -2,7 +2,7 @@
 About Recipes
 ----
 
-Recipes are used to run commands before and after a build, recipes are defined in the makefile as `recipe_data` as a child of `recipes`.
+Recipes are used to run commands before and after a build, recipes are defined in the makefile as `recipe_data` as a child of `recipes`.<br>
 Example:
 ```json
 "recipes":[{
@@ -14,7 +14,7 @@ Example:
 ----
 
 SharpMake will by default run recipes with the same name as their parent target. Recipe names are set via the `recipe_name` tag.<br>
-You can tell SharpMake that a given target should only run a recipe by setting the `command_only` tag to true.
+You can tell SharpMake that a given target should only run a recipe by setting the `command_only` tag to true.<br>
 Example:
 ```json
 "recipes":[{
