@@ -4,7 +4,7 @@ Basic Command
 
 SharpMake is built to be simple to use, but still have powerful commands for those who needs it.<br>
 To execute an target build from an Makefile simply run: `smake (target)`. _(Where `target` is the name of the target you want to build)._<br>
-You can choose to run `smake` **without** any `target` parameters if you want to execute the default target build.<br>
+You can choose to run `smake` without any `target` parameters, if you want to execute the default target build.<br>
 Example:
 ```
 smake
