@@ -33,3 +33,9 @@ Example:
 smake --out foo               # sets output file to be 'foo'
 smake --out bar               # sets output file to be 'bar'
 ```
+
+If you want to clean a build directory (wipe it for files), the `clean` flag will run the cleaning sequence.<br>
+Example
+```
+smake --clean                 # cleans the set output directory.
+```
