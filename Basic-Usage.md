@@ -8,8 +8,8 @@ You can choose to run `smake` without any `target` parameters, if you want to ex
 
 Example:
 ```
-smake # Runs the default target
-smake clean # Runs the target 'clean'
+smake                           # Runs the default target
+smake clean                     # Runs the target 'clean'
 ```
 
 ----
