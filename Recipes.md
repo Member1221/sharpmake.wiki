@@ -40,16 +40,16 @@ Example:
     "command_only": true,
     "recipe_name": "default",
     "recipe_data":[{
+        "is_post": false,
         "commands": [
             "echo foo"
-        ],
-        "is_post": false
+        ]
     },
     {
+        "is_post": true,
         "commands": [
             "smake clean"
-        ],
-        "is_post": true
+        ]
     }]
 }]
 ```
