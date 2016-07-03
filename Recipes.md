@@ -31,20 +31,24 @@ Recipe Data
 ----
 
 Recipe data is bulks of commands and arguments that makes up the recipe. Recipe data can be marked as `pre` or `post`, by setting the tag `is_post` to a boolean value. `true` if it's post, `false` if it's pre.<br>
-To set a given command set the `command` tag to a command **(WITHOUT ARGUMENTS)**, thereafter you can put the arguments into the `arguments` tag.<br>
+
+Commands are specificed by the `commands` tag. The `commands` tag is an string array of commands belonging in the recipe data.
+
 Example:
 ```json
 "recipes":[{
     "command_only": true,
     "recipe_name": "default",
     "recipe_data":[{
-        "command": "echo",
-        "arguments": "foo",
+        "commands": [
+            "echo foo"
+        ],
         "is_post": false
     },
     {
-        "command": "smake",
-        "arguments": "clean",
+        "commands": [
+            "smake clean"
+        ],
         "is_post": true
     }]
 }]
